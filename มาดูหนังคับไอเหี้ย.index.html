@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ไปเที่ยวกันเถอะ — Meme Edition</title>
+<title>มึงจะไปดูหนังกับกูมั้ย — Meme Edition</title>
 <style>
 :root{--ink:#191919;--paper:#fffdf6;--pink:#ff4fa3;--yellow:#ffe45c;--blue:#69d7ff;--green:#8cff9b}
 *{box-sizing:border-box}body{margin:0;background:var(--yellow);color:var(--ink);font-family:system-ui,"Tahoma",sans-serif}
@@ -34,18 +34,18 @@ input{font:inherit;padding:12px;border:3px solid #111;border-radius:10px;max-wid
 </head>
 <body>
 <div class="wrap">
-  <div class="top"><span class="tag">MEME INVITATION™</span><span>ภารกิจ: ชวนเพื่อนไปเที่ยว 🫡</span></div>
+  <div class="top"><span class="tag">MEME INVITATION™</span><span>ภารกิจ: มาดูหนังกับกูสะ 🫡</span></div>
 
   <section id="intro" class="card">
     <div class="meme">🗿👉🚗</div>
-    <div class="caption">POV: เพื่อนคนนี้ต้องออกจากบ้านบ้างแล้ว</div>
-    <h1>ไปเที่ยวกัน<br>ไหมมมม?!</h1>
-    <p>ขอเชิญท่านร่วมภารกิจออกไปใช้ชีวิต สูดอากาศ และเสียเงินอย่างมีความสุข 🤝</p>
+    <div class="caption">POV: มึงต้องออกจากบ้านแล้วมาดูหนังกับกู</div>
+    <h1>ไป<br>ไหมมมม?!</h1>
+    <p>ขอเชิญท่านร่วมภารกิจออกไปดูหนัง dc.doom และเสียเงินอย่างมีความสุข 🤝</p>
     <div class="buttons">
-      <button class="yes" onclick="startParty()">ตกลง! ไปดิ 🎉</button>
-      <button class="no" id="noBtn" onclick="noAttempt()">ไม่ไปอะ 😴</button>
+      <button class="yes" onclick="startParty()">จัด 🎉</button>
+      <button class="no" id="noBtn" onclick="noAttempt()">ไปหาแม่ 😴</button>
     </div>
-    <p class="small" style="text-align:center">*ปุ่มไม่ไปอาจมีความคิดเป็นของตัวเองนิดหน่อย*</p>
+    <p class="small" style="text-align:center">*มึงจะไปดีๆหรือไปด้วยส้นตีน*</p>
   </section>
 
   <section id="game" class="card hidden">
@@ -57,35 +57,35 @@ input{font:inherit;padding:12px;border:3px solid #111;border-radius:10px;max-wid
     <div class="gamebox" id="gameArea"></div>
     <div class="status" id="status" aria-live="polite"></div>
     <div class="buttons"><button class="mainbtn hidden" id="nextBtn" onclick="nextGame()">ไปด่านต่อไป ➜</button></div>
-    <p class="small">หมายเหตุ: มินิเกมเป็นมุกขำ ๆ ข้ามหรือหยุดเล่นได้เสมอ</p>
+    <p class="small">หมายเหตุ: ถ้ามึงไปมึง ข้ามหรือหยุดเล่นได้เสมอ</p>
   </section>
 
   <section id="ending" class="card hidden">
     <div class="meme" id="endMeme">🗿</div>
-    <div class="caption">MISSION COMPLETE (หรือยังนะ?)</div>
+    <div class="caption">MISSION COMPLETE (ไอสัสเล่นตัวอ่อ)</div>
     <h1 id="endTitle">สรุปว่า...</h1>
-    <p id="endText">ถึงเวลาตัดสินใจแล้ว!</p>
+    <p id="endText">สรุปมึงจะไปมั้ย</p>
     <div class="buttons">
-      <button class="yes" onclick="celebrate()">โอเค ไปเที่ยว! 🎊</button>
-      <button class="no" onclick="decline()">ขอผ่านรอบนี้ 😌</button>
+      <button class="yes" onclick="celebrate()">มึงจะไปดีๆมั้ย🎊</button>
+      <button class="no" onclick="decline()">ก็กุไม่ไปอะเป็นคไร😌</button>
     </div>
   </section>
 
   <section id="celebration" class="card hidden">
     <div class="meme">🥳🎉🕺</div>
     <h1>เยสสส!</h1>
-    <div class="caption">เพื่อนตอบตกลงแล้ว โลกสงบสุข</div>
-    <p>ภารกิจชวนเพื่อนไปเที่ยวสำเร็จ! ต่อไปก็เหลือแค่เลือกวันและสถานที่แล้วล่ะ 😎</p>
-    <div class="buttons"><button class="mainbtn" onclick="location.reload()">เล่นมุกนี้อีกรอบ 🔁</button></div>
+    <div class="caption">ดีมากที่มึงยอมมา ไม่งั้นกุจะดักตบมึงแทน</div>
+    <p>เลือกวันและเวลามา ถ้าไม่ก็19,20 เวลา9โมงที่โลตัส 😎</p>
+    <div class="buttons"><button class="mainbtn" onclick="location.reload()">ไอสาสสสส 🔁</button></div>
   </section>
   <section id="declined" class="card hidden">
     <div class="meme">🫡🛌</div>
-    <h1>รับทราบ...</h1>
-    <div class="caption">วันนี้โหมดพักผ่อนชนะไปก่อน</div>
-    <p>ไม่เป็นไร ไว้โอกาสหน้าค่อยชวนกันใหม่ 💛</p>
+    <h1>สาดไปสมาชิก...</h1>
+    <div class="caption">กุยอมให้ก่อน</div>
+    <p>ไอสัสเดะกุชวนใหม่ ถ้ามึงไม่ไปนะ </p>
     <div class="buttons"><button class="mainbtn" onclick="location.reload()">กลับไปหน้าแรก</button></div>
   </section>
-  <div class="footer">ทำด้วยความกวนระดับ 9999% • แต่เคารพคำตอบเพื่อนเสมอ 💛</div>
+  <div class="footer">ทำด้วยความกวนระดับ 9999% • แต่มึงต้องไปกับกู</div>
 </div>
 <script>
 const $=id=>document.getElementById(id);
